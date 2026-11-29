@@ -1,7 +1,9 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
 
     <meta name="viewport"
@@ -10,34 +12,1481 @@
     <meta name="description"
           content="Muhammed Shamil KT - Cloud and DevOps Engineering Portfolio">
 
+    <meta name="theme-color" content="#0B0D0C">
+
     <title>Muhammed Shamil KT | Cloud & DevOps Engineer</title>
 
-    <link rel="icon" type="image/svg+xml"
-      href="assets/images/favicon.svg">
+    <!-- Favicon -->
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assets/images/favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+
+    <!-- Stylesheets -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
 
+    <!-- JavaScript -->
     <script src="js/projects.js" defer></script>
     <script src="js/main.js" defer></script>
+    <!-- Lucide icon library -->
+<script
+    defer
+    src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js">
+</script>
 </head>
 
 <body>
 
-    <main class="initial-screen">
 
-        <span class="brand">Shamil<span>.dev</span></span>
+<header id="site-header" class="site-header">
 
-        <h1>Muhammed Shamil KT</h1>
+    <div class="container nav-container">
 
-        <h2>Cloud & DevOps Engineer</h2>
+        <!-- Brand -->
+        <a href="#home" class="nav-brand">
+            Shamil<span>.dev</span>
+        </a>
 
-        <p>Portfolio under development.</p>
+        <!-- Mobile menu button -->
+        <button
+            id="menu-toggle"
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="main-nav">
 
-        <span class="status">
-            Development environment initialized
-        </span>
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <!-- Main navigation -->
+        <nav id="main-nav"
+             class="main-nav"
+             aria-label="Main navigation">
+
+            <a href="#home"
+               class="nav-link active"
+               aria-current="location">Home</a>
+
+            <a href="#about"
+               class="nav-link">About</a>
+
+            <a href="#skills"
+               class="nav-link">Skills</a>
+
+            <a href="#projects"
+               class="nav-link">Projects</a>
+
+            <a href="#experience"
+               class="nav-link">Experience</a>
+
+            <a href="#education"
+               class="nav-link">Education</a>
+
+            <a href="#contact"
+               class="nav-link">Contact</a>
+
+        </nav>
+
+    </div>
+
+</header>
+<!-- Accessibility -->
+    <a href="#main-content" class="skip-link">
+        Skip to content
+    </a>
+
+    <!-- Navigation will be implemented in Section 3.2 -->
+
+
+    <!-- Main portfolio -->
+    <main id="main-content" tabindex="-1">
+
+        <!-- 01. Home -->
+
+<section id="home"
+         class="section hero-section"
+         aria-labelledby="home-title">
+
+    <div class="container hero-container">
+
+        <!-- Professional introduction -->
+
+        <div class="hero-content">
+
+            <p class="section-label">
+                01 / Home
+            </p>
+
+            <p class="hero-greeting">
+                Hello, I'm
+            </p>
+
+            <h1 id="home-title">
+                Muhammed<br>
+                Shamil KT
+            </h1>
+
+            <h2 class="hero-role">
+                Cloud &amp; DevOps Engineer
+            </h2>
+
+            <p class="hero-description">
+                Building reliable infrastructure,
+                automating deployments and developing
+                cloud-native solutions with a focus on
+                scalability, security and operational
+                efficiency.
+            </p>
+
+            <div class="hero-location">
+                <i data-lucide="map-pin"></i>
+                <span>Dubai, United Arab Emirates</span>
+            </div>
+
+            <!-- Primary actions -->
+
+            <div class="button-group hero-actions">
+
+                <a href="#projects"
+                   class="btn btn-primary">
+
+                    Explore Projects
+                    <i data-lucide="arrow-up-right"></i>
+
+                </a>
+
+                <div class="cv-dropdown" id="cv-dropdown">
+
+                    <button
+                        id="cv-toggle"
+                        class="btn btn-outline"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="cv-options">
+
+                        <i data-lucide="download"></i>
+                        Download CV
+                        <i data-lucide="chevron-down"></i>
+
+                    </button>
+
+                    <div id="cv-options"
+                         class="cv-options"
+                         hidden>
+
+                        <a href="assets/resumes/cloud-devops.pdf"
+                           download>
+
+                            <i data-lucide="cloud"></i>
+
+                            <span>
+                                Cloud &amp; DevOps
+                                <small>Primary CV</small>
+                            </span>
+
+                        </a>
+
+                        <a href="assets/resumes/linux-sysadmin.pdf"
+                           download>
+
+                            <i data-lucide="server"></i>
+
+                            <span>
+                                Linux System Administrator
+                                <small>Infrastructure CV</small>
+                            </span>
+
+                        </a>
+
+                        <a href="assets/resumes/it-support.pdf"
+                           download>
+
+                            <i data-lucide="monitor"></i>
+
+                            <span>
+                                IT Support
+                                <small>Technical Support CV</small>
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Professional social links -->
+
+            <div class="hero-socials">
+
+                <a href="https://github.com/shamiltech8"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub profile"
+                   title="GitHub">
+
+                    <i data-lucide="github"></i>
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/muhammed-shamil-kt"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="LinkedIn profile"
+                   title="LinkedIn">
+
+                    <i data-lucide="linkedin"></i>
+
+                </a>
+
+                <a href="mailto:mohdshamil.dev@gmail.com"
+                   aria-label="Send email"
+                   title="Email">
+
+                    <i data-lucide="mail"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Professional photograph -->
+
+        <div class="hero-visual">
+
+            <div class="portrait-frame">
+
+                <div class="portrait-glow"></div>
+
+                <img
+                    src="assets/images/profile.png"
+                    alt="Professional portrait of Muhammed Shamil KT"
+                    class="hero-portrait"
+                    width="1100"
+                    height="1430"
+                    fetchpriority="high">
+
+                <span class="portrait-corner top-left"></span>
+                <span class="portrait-corner bottom-right"></span>
+
+            </div>
+
+            <div class="portrait-caption">
+                <span></span>
+                Cloud · Infrastructure · Automation
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Scroll indicator -->
+
+    <a href="#about"
+       class="scroll-indicator"
+       aria-label="Scroll to About Me">
+
+        <span>Scroll to explore</span>
+        <i data-lucide="chevron-down"></i>
+
+    </a>
+
+</section>
+
+
+<section id="about"
+         class="section about-section"
+         aria-labelledby="about-title">
+
+    <div class="container">
+
+        <p class="section-label">
+            02 / About
+        </p>
+
+        <h2 id="about-title"
+            class="section-title">
+
+            Engineering with
+            <span class="accent-text">Purpose.</span>
+
+        </h2>
+
+        <div class="about-grid">
+
+            <!-- Professional introduction -->
+
+            <div class="about-content">
+
+                <h3 class="about-subtitle">
+                    A passion for infrastructure,
+                    automation and continuous learning.
+                </h3>
+
+                <p>
+                    I'm an Information Technology graduate
+                    with a strong interest in Cloud Computing,
+                    DevOps and infrastructure operations.
+                    I enjoy understanding how systems work,
+                    solving technical problems and building
+                    reliable technology solutions.
+                </p>
+
+                <p>
+                    Through hands-on projects, I have gained
+                    practical experience in deploying
+                    containerized applications, automating
+                    CI/CD pipelines, provisioning cloud
+                    infrastructure and implementing
+                    monitoring solutions.
+                </p>
+
+                <p>
+                    My current focus is strengthening my
+                    expertise in Linux, networking, cloud
+                    infrastructure and system administration
+                    while pursuing opportunities in Cloud,
+                    DevOps and infrastructure engineering.
+                </p>
+
+                <div class="about-location">
+
+                    <i data-lucide="map-pin"></i>
+
+                    <span>
+                        Based in Dubai, UAE
+                    </span>
+
+                </div>
+
+                <a href="#skills"
+                   class="about-link">
+
+                    Explore my technical skills
+
+                    <i data-lucide="arrow-right"></i>
+
+                </a>
+
+            </div>
+
+            <!-- Technical focus areas -->
+
+            <div class="about-focus">
+
+                <article class="focus-card">
+
+                    <div class="focus-icon">
+                        <i data-lucide="cloud"></i>
+                    </div>
+
+                    <div class="focus-content">
+
+                        <h3>Cloud Infrastructure</h3>
+
+                        <p>
+                            AWS, cloud deployments and
+                            infrastructure provisioning.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="focus-card">
+
+                    <div class="focus-icon">
+                        <i data-lucide="workflow"></i>
+                    </div>
+
+                    <div class="focus-content">
+
+                        <h3>DevOps &amp; Automation</h3>
+
+                        <p>
+                            CI/CD pipelines, containerization
+                            and infrastructure as code.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="focus-card">
+
+                    <div class="focus-icon">
+                        <i data-lucide="terminal"></i>
+                    </div>
+
+                    <div class="focus-content">
+
+                        <h3>Systems &amp; Operations</h3>
+
+                        <p>
+                            Linux administration, monitoring
+                            and infrastructure troubleshooting.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="focus-card">
+
+                    <div class="focus-icon">
+                        <i data-lucide="book-open"></i>
+                    </div>
+
+                    <div class="focus-content">
+
+                        <h3>Continuous Learning</h3>
+
+                        <p>
+                            Networking, system administration
+                            and modern cloud technologies.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="skills"
+         class="section skills-section"
+         aria-labelledby="skills-title">
+
+    <div class="container">
+
+        <p class="section-label">03 / Skills</p>
+
+        <h2 id="skills-title" class="section-title">
+            My Technical
+            <span class="accent-text">Toolkit.</span>
+        </h2>
+
+        <p class="skills-intro">
+            Technologies I use to build, automate,
+            deploy and monitor modern infrastructure.
+        </p>
+
+        <div class="skills-grid">
+
+            <!-- Cloud Infrastructure -->
+
+            <article class="skill-card">
+
+                <div class="skill-card-heading">
+                    <i data-lucide="cloud"></i>
+                    <h3>Cloud Infrastructure</h3>
+                </div>
+
+                <div class="technology-grid">
+
+                    <div class="technology">
+                        <i class="devicon-amazonwebservices-plain-wordmark colored"></i>
+                        <span>AWS</span>
+                    </div>
+
+                    <div class="technology aws-service">
+                        <i data-lucide="server"></i>
+                        <span>EC2</span>
+                    </div>
+
+                    <div class="technology aws-service">
+                        <i data-lucide="package"></i>
+                        <span>ECR</span>
+                    </div>
+
+                    <div class="technology aws-service">
+                        <i data-lucide="database"></i>
+                        <span>S3</span>
+                    </div>
+
+                    <div class="technology aws-service">
+                        <i data-lucide="shield-check"></i>
+                        <span>IAM</span>
+                    </div>
+
+                    <div class="technology aws-service">
+                        <i data-lucide="network"></i>
+                        <span>VPC</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Containers and Orchestration -->
+
+            <article class="skill-card">
+
+                <div class="skill-card-heading">
+                    <i data-lucide="container"></i>
+                    <h3>Containers &amp; Orchestration</h3>
+                </div>
+
+                <div class="technology-grid">
+
+                    <div class="technology">
+                        <i class="devicon-docker-plain colored"></i>
+                        <span>Docker</span>
+                    </div>
+
+                    <div class="technology">
+                        <i class="devicon-docker-plain colored"></i>
+                        <span>Docker Compose</span>
+                    </div>
+
+                    <div class="technology">
+                        <i class="devicon-kubernetes-plain colored"></i>
+                        <span>Kubernetes</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- CI/CD and Automation -->
+
+            <article class="skill-card">
+
+                <div class="skill-card-heading">
+                    <i data-lucide="workflow"></i>
+                    <h3>CI/CD &amp; Automation</h3>
+                </div>
+
+                <div class="technology-grid">
+
+                    <div class="technology">
+                        <i class="devicon-jenkins-line colored"></i>
+                        <span>Jenkins</span>
+                    </div>
+
+                    <div class="technology">
+                        <i class="devicon-ansible-plain"></i>
+                        <span>Ansible</span>
+                    </div>
+
+                    <div class="technology">
+                        <i class="devicon-git-plain colored"></i>
+                        <span>Git</span>
+                    </div>
+
+                    <div class="technology">
+                        <i class="devicon-github-original"></i>
+                        <span>GitHub</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Infrastructure as Code -->
+
+            <article class="skill-card">
+
+                <div class="skill-card-heading">
+                    <i data-lucide="layers"></i>
+                    <h3>Infrastructure as Code</h3>
+                </div>
+
+                <div class="technology-grid">
+
+                    <div class="technology">
+                        <i class="devicon-terraform-plain colored"></i>
+                        <span>Terraform</span>
+                    </div>
+
+                    <div class="technology hcl-icon">
+                        <i data-lucide="file-code"></i>
+                        <span>HCL</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Systems and Networking -->
+
+            <article class="skill-card">
+
+                <div class="skill-card-heading">
+                    <i data-lucide="terminal"></i>
+                    <h3>Systems &amp; Networking</h3>
+                </div>
+
+                <div class="technology-grid">
+
+                    <div class="technology">
+                        <i class="devicon-linux-plain"></i>
+                        <span>Linux</span>
+                    </div>
+
+                    <div class="technology">
+                        <i class="devicon-windows11-original colored"></i>
+                        <span>Windows</span>
+                    </div>
+
+                    <div class="technology">
+                        <i class="devicon-bash-plain"></i>
+                        <span>Bash</span>
+                    </div>
+
+                    <div class="technology">
+                        <i class="devicon-powershell-plain colored"></i>
+                        <span>PowerShell</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Monitoring and Development -->
+
+            <article class="skill-card">
+
+                <div class="skill-card-heading">
+                    <i data-lucide="activity"></i>
+                    <h3>Monitoring &amp; Development</h3>
+                </div>
+
+                <div class="technology-grid">
+
+                    <div class="technology">
+                        <i class="devicon-prometheus-original colored"></i>
+                        <span>Prometheus</span>
+                    </div>
+
+                    <div class="technology">
+                        <i class="devicon-grafana-plain colored"></i>
+                        <span>Grafana</span>
+                    </div>
+
+                    <div class="technology">
+                        <i class="devicon-python-plain colored"></i>
+                        <span>Python</span>
+                    </div>
+
+                    <div class="technology">
+                        <i class="devicon-flask-original"></i>
+                        <span>Flask</span>
+                    </div>
+
+                    <div class="technology">
+                        <i class="devicon-postgresql-plain colored"></i>
+                        <span>PostgreSQL</span>
+                    </div>
+
+                    <div class="technology">
+                        <i class="devicon-nginx-original colored"></i>
+                        <span>Nginx</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <p class="skills-learning">
+            Currently strengthening: TCP/IP, DNS,
+            DHCP and networking fundamentals.
+        </p>
+
+        <a href="#projects" class="skills-project-link">
+            See these technologies in action
+            <i data-lucide="arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<section id="projects"
+         class="section projects-section"
+         aria-labelledby="projects-title">
+
+    <div class="container">
+
+        <p class="section-label">04 / Projects</p>
+
+        <h2 id="projects-title" class="section-title">
+            Engineering in
+            <span class="accent-text">Action.</span>
+        </h2>
+
+        <p class="projects-intro">
+            Practical projects across cloud infrastructure,
+            automation and systems operations.
+        </p>
+
+        <div class="project-carousel"
+             aria-label="Featured engineering projects"
+             aria-roledescription="carousel">
+
+            <article class="project-card"
+                     id="project-card"
+                     aria-live="polite">
+
+                <div class="project-visual"
+                     id="project-visual">
+
+                    <div class="project-placeholder">
+                        <i data-lucide="cloud"></i>
+                        <span>Project Architecture</span>
+                    </div>
+
+                </div>
+
+                <div class="project-content">
+
+                    <p class="project-category"
+                       id="project-category"></p>
+
+                    <h3 id="project-name"
+                        class="project-name"></h3>
+
+                    <p id="project-description"
+                       class="project-description"></p>
+
+                    <div id="project-technologies"
+                         class="project-technologies">
+                    </div>
+
+                    <div class="project-actions">
+
+                        <button type="button"
+                                id="project-details"
+                                class="btn btn-primary">
+
+                            View Project
+                            <i data-lucide="arrow-up-right"></i>
+
+                        </button>
+
+                        <a id="project-github"
+                           class="btn btn-outline"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <i data-lucide="github"></i>
+                            GitHub
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+            <div class="carousel-controls">
+
+                <button type="button"
+                        id="project-prev"
+                        class="carousel-arrow"
+                        aria-label="Previous project">
+
+                    <i data-lucide="arrow-left"></i>
+
+                </button>
+
+                <div id="project-indicators"
+                     class="project-indicators">
+                </div>
+
+                <div class="carousel-counter"
+                     id="project-counter">
+
+                    01 / 04
+
+                </div>
+
+                <button type="button"
+                        id="project-next"
+                        class="carousel-arrow"
+                        aria-label="Next project">
+
+                    <i data-lucide="arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <dialog id="project-dialog"
+                class="project-dialog"
+                aria-labelledby="dialog-title">
+
+            <div class="dialog-header">
+
+                <h3 id="dialog-title"></h3>
+
+                <button type="button"
+                        id="dialog-close"
+                        class="carousel-arrow"
+                        aria-label="Close project details">
+
+                    <i data-lucide="x"></i>
+
+                </button>
+
+            </div>
+
+            <p id="dialog-description"></p>
+
+            <h4>Implementation highlights</h4>
+
+            <ul id="dialog-highlights"></ul>
+
+        </dialog>
+
+    </div>
+
+</section>
+
+
+
+<section id="experience"
+         class="section experience-section"
+         aria-labelledby="experience-title">
+
+    <div class="container">
+
+        <p class="section-label">05 / Experience</p>
+
+        <h2 id="experience-title" class="section-title">
+            My Professional
+            <span class="accent-text">Journey.</span>
+        </h2>
+
+        <p class="experience-intro">
+            Developing practical expertise across cloud
+            infrastructure, systems and technical operations.
+        </p>
+
+        <div class="experience-timeline">
+
+            <!-- Professional Employment -->
+
+            <article class="experience-item">
+
+                <div class="timeline-marker">
+                    <i data-lucide="briefcase-business"></i>
+                </div>
+
+                <div class="experience-card">
+
+                    <div class="experience-header">
+
+                        <div>
+
+                            <p class="experience-type">
+                                Professional Experience
+                            </p>
+
+                            <h3 class="experience-role">
+                                Junior IT &amp; Cloud Operations Engineer
+                            </h3>
+
+                            <p class="experience-company">
+                                Quadvare
+                            </p>
+
+                        </div>
+
+                        <div class="experience-date">
+                            <i data-lucide="calendar"></i>
+                            <span>Sep 2025 – Jul 2026</span>
+                        </div>
+
+                    </div>
+
+                    <!-- Add confirmed responsibilities here -->
+
+                </div>
+
+            </article>
+
+            <!-- Internship -->
+
+            <article class="experience-item">
+
+                <div class="timeline-marker">
+                    <i data-lucide="graduation-cap"></i>
+                </div>
+
+                <div class="experience-card">
+
+                    <div class="experience-header">
+
+                        <div>
+
+                            <p class="experience-type">
+                                Internship
+                            </p>
+
+                            <h3 class="experience-role">
+                                Ethical Hacking &amp; Cybersecurity
+                            </h3>
+
+                            <p class="experience-company">
+                                PACE Lab
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Add confirmed internship details here -->
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <a href="#education" class="experience-education-link">
+            Explore my education and certifications
+            <i data-lucide="arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<section id="education"
+         class="section education-section"
+         aria-labelledby="education-title">
+
+    <div class="container">
+
+        <p class="section-label">06 / Education</p>
+
+        <h2 id="education-title" class="section-title">
+            Learning Without
+            <span class="accent-text">Limits.</span>
+        </h2>
+
+        <p class="education-intro">
+            Academic foundations, technical training and
+            continuous professional development.
+        </p>
+
+        <div class="education-grid">
+
+            <!-- Academic Education -->
+
+            <div class="education-column">
+
+                <h3 class="education-column-title">
+                    <i data-lucide="graduation-cap"></i>
+                    Education
+                </h3>
+
+                <article class="degree-card">
+
+                    <div class="degree-icon">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+
+                    <p class="credential-type">
+                        Undergraduate Degree
+                    </p>
+
+                    <h3 class="degree-title">
+                        Bachelor of Technology
+                    </h3>
+
+                    <p class="degree-specialization">
+                        Information Technology
+                    </p>
+
+                    <div class="degree-institution">
+
+                        <h4>MEA Engineering College</h4>
+
+                        <p>
+                            APJ Abdul Kalam Technological University
+                        </p>
+
+                    </div>
+
+                    <div class="degree-meta">
+
+                        <div>
+                            <i data-lucide="calendar"></i>
+                            <span>2021 – 2026</span>
+                        </div>
+
+                        <div>
+                            <i data-lucide="map-pin"></i>
+                            <span>Kerala, India</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Continuous Learning -->
+
+                <article class="learning-card">
+
+                    <div class="credential-icon">
+                        <i data-lucide="book-open"></i>
+                    </div>
+
+                    <div>
+
+                        <h4>Continuous Learning</h4>
+
+                        <p>
+                            Strengthening Linux, networking,
+                            cloud infrastructure and system
+                            administration skills.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- Technical Training -->
+
+            <div class="education-column">
+
+                <h3 class="education-column-title">
+                    <i data-lucide="award"></i>
+                    Certifications &amp; Training
+                </h3>
+
+                <div class="credentials-list">
+
+                    <article class="credential-card">
+
+                        <div class="credential-icon">
+                            <i data-lucide="network"></i>
+                        </div>
+
+                        <div class="credential-content">
+
+                            <p class="credential-type">
+                                Technical Training
+                            </p>
+
+                            <h4>Computer Networking</h4>
+
+                            <p class="credential-issuer">
+                                Network Bulls
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="credential-card">
+
+                        <div class="credential-icon">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+
+                        <div class="credential-content">
+
+                            <p class="credential-type">
+                                Technical Training
+                            </p>
+
+                            <h4>
+                                Ethical Hacking &amp; Cybersecurity
+                            </h4>
+
+                            <p class="credential-issuer">
+                                PACE Lab
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="credential-card">
+
+                        <div class="credential-icon">
+                            <i data-lucide="brain-circuit"></i>
+                        </div>
+
+                        <div class="credential-content">
+
+                            <p class="credential-type">
+                                Professional Development
+                            </p>
+
+                            <h4>Generative AI with Copilot</h4>
+
+                            <p class="credential-issuer">
+                                Microsoft
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="credential-card">
+
+                        <div class="credential-icon">
+                            <i data-lucide="presentation"></i>
+                        </div>
+
+                        <div class="credential-content">
+
+                            <p class="credential-type">
+                                Participation
+                            </p>
+
+                            <h4>Webinar Participation</h4>
+
+                            <p class="credential-issuer">
+                                GUVI &times; HCL
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <a href="#contact" class="education-contact-link">
+
+            Let's connect
+
+            <i data-lucide="arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<section id="contact"
+         class="section contact-section"
+         aria-labelledby="contact-title">
+
+    <div class="container">
+
+        <p class="section-label">07 / Contact</p>
+
+        <div class="contact-grid">
+
+            <!-- Contact introduction -->
+
+            <div class="contact-content">
+
+                <div class="availability-status">
+
+                    <span class="availability-dot"></span>
+
+                    Open to opportunities
+
+                </div>
+
+                <h2 id="contact-title" class="section-title">
+
+                    Let's Build
+
+                    <span class="accent-text">
+                        Something Together.
+                    </span>
+
+                </h2>
+
+                <p class="contact-description">
+
+                    I'm open to opportunities in cloud
+                    engineering, DevOps, infrastructure
+                    and systems operations.
+
+                </p>
+
+                <p class="contact-description">
+
+                    Whether you're a recruiter, an engineer
+                    or someone interested in collaboration,
+                    I'd be happy to connect.
+
+                </p>
+
+                <div class="contact-location">
+
+                    <i data-lucide="map-pin"></i>
+
+                    <span>Dubai, United Arab Emirates</span>
+
+                </div>
+
+                <a href="mailto:mohdshamil.dev@gmail.com"
+                   class="btn btn-primary contact-cta">
+
+                    <i data-lucide="mail"></i>
+
+                    Get in Touch
+
+                    <i data-lucide="arrow-up-right"></i>
+
+                </a>
+
+            </div>
+
+            <!-- Contact channels -->
+
+            <div class="contact-channels">
+
+                <!-- Email -->
+
+                <article class="contact-card">
+
+                    <div class="contact-icon">
+
+                        <i data-lucide="mail"></i>
+
+                    </div>
+
+                    <div class="contact-card-content">
+
+                        <h3>Email</h3>
+
+                        <a href="mailto:mohdshamil.dev@gmail.com"
+                           id="contact-email">
+
+                            mohdshamil.dev@gmail.com
+
+                        </a>
+
+                    </div>
+
+                    <button type="button"
+                            id="copy-email"
+                            class="contact-action"
+                            aria-label="Copy email address"
+                            title="Copy email address">
+
+                        <i data-lucide="copy"></i>
+
+                    </button>
+
+                </article>
+
+                <!-- LinkedIn -->
+
+                <a href="https://www.linkedin.com/in/muhammed-shamil-kt"
+                   class="contact-card"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="contact-icon">
+
+                        <i data-lucide="linkedin"></i>
+
+                    </div>
+
+                    <div class="contact-card-content">
+
+                        <h3>LinkedIn</h3>
+
+                        <p>Connect professionally</p>
+
+                    </div>
+
+                    <span class="contact-action">
+
+                        <i data-lucide="arrow-up-right"></i>
+
+                    </span>
+
+                </a>
+
+                <!-- GitHub -->
+
+                <a href="https://github.com/shamiltech8"
+                   class="contact-card"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="contact-icon">
+
+                        <i data-lucide="github"></i>
+
+                    </div>
+
+                    <div class="contact-card-content">
+
+                        <h3>GitHub</h3>
+
+                        <p>Explore my repositories</p>
+
+                    </div>
+
+                    <span class="contact-action">
+
+                        <i data-lucide="arrow-up-right"></i>
+
+                    </span>
+
+                </a>
+
+                <p id="contact-feedback"
+                   class="contact-feedback"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </div>
+
+        </div>
+
+        <!-- Website footer -->
+
+        <footer class="portfolio-footer">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <a href="#home" class="nav-brand">
+
+                        Shamil<span>.dev</span>
+
+                    </a>
+
+                    <p>Cloud &amp; DevOps Engineer</p>
+
+                </div>
+
+                <a href="#home" class="back-to-top">
+
+                    Back to top
+
+                    <i data-lucide="arrow-up"></i>
+
+                </a>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    &copy; <span id="footer-year">2026</span>
+                    Muhammed Shamil KT.
+
+                </p>
+
+                <p>
+
+                    Designed &amp; built with
+                    <i data-lucide="code-2"></i>
+
+                </p>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+</section>
+
 
     </main>
 
+<!-- Vertical section navigation -->
+
+<nav class="section-nav"
+     aria-label="Section navigation">
+
+    <a href="#home"
+       class="section-dot active"
+       aria-label="Home"
+       aria-current="location">
+        <span>Home</span>
+    </a>
+
+    <a href="#about"
+       class="section-dot"
+       aria-label="About">
+        <span>About</span>
+    </a>
+
+    <a href="#skills"
+       class="section-dot"
+       aria-label="Skills">
+        <span>Skills</span>
+    </a>
+
+    <a href="#projects"
+       class="section-dot"
+       aria-label="Projects">
+        <span>Projects</span>
+    </a>
+
+    <a href="#experience"
+       class="section-dot"
+       aria-label="Experience">
+        <span>Experience</span>
+    </a>
+
+    <a href="#education"
+       class="section-dot"
+       aria-label="Education">
+        <span>Education</span>
+    </a>
+
+    <a href="#contact"
+       class="section-dot"
+       aria-label="Contact">
+        <span>Contact</span>
+    </a>
+
+</nav>
+
+
 </body>
+
 </html>
