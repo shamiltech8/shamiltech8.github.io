@@ -1,0 +1,28 @@
+
+/* Tablet devices */
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}
+
+/* Mobile devices */
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    .status {
+        font-size: 11px;
+    }
+}

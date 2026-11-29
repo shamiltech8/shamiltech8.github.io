@@ -1,0 +1,86 @@
+
+/* ==============================
+   PORTFOLIO DESIGN SYSTEM
+   ============================== */
+
+:root {
+    --bg-primary: #0B0D0C;
+    --bg-card: #151A18;
+
+    --accent-primary: #10B981;
+    --accent-hover: #34D399;
+
+    --text-primary: #F1F5F9;
+    --text-secondary: #9CA3AF;
+
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+}
+
+/* Global reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+
+/* Temporary initialization screen */
+
+.initial-screen {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 24px;
+}
+
+.brand {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 32px;
+}
+
+.brand span {
+    color: var(--accent-primary);
+}
+
+h1 {
+    font-family: var(--font-heading);
+    font-size: 48px;
+}
+
+h2 {
+    color: var(--accent-primary);
+    font-size: 24px;
+    margin-top: 8px;
+}
+
+p {
+    color: var(--text-secondary);
+    margin-top: 16px;
+}
+
+.status {
+    font-family: var(--font-mono);
+    color: var(--accent-primary);
+    font-size: 13px;
+    margin-top: 32px;
+    padding: 10px 20px;
+    border: 1px solid var(--accent-primary);
+    border-radius: 6px;
+}
