@@ -1,0 +1,519 @@
+/* ========================================
+   EXPANDED PROJECT DETAILS
+   ======================================== */
+
+.project-dialog.expanded-project-dialog {
+    width: min(1100px, calc(100% - 48px));
+    height: min(860px, 90vh);
+    height: min(860px, 90dvh);
+    max-height: 90vh;
+    max-height: 90dvh;
+    padding: 0;
+    overflow: hidden;
+    background: var(--bg-primary);
+    border-radius: 20px;
+}
+
+.expanded-project-dialog[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.expanded-project-dialog .dialog-header {
+    align-items: flex-start;
+    padding: 28px 32px 22px;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.detail-heading {
+    min-width: 0;
+}
+
+.expanded-project-dialog .detail-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--accent-primary);
+    margin-bottom: 10px;
+}
+
+.expanded-project-dialog .dialog-header h3 {
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    line-height: 1.25;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.expanded-project-dialog #detail-category {
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+
+.detail-status {
+    display: inline-flex;
+    padding: 5px 12px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    border: 1px solid var(--accent-border);
+    border-radius: 20px;
+    background: rgba(16, 185, 129, 0.08);
+    color: var(--accent-hover);
+}
+
+.detail-status.is-ongoing {
+    background: rgba(245, 158, 11, 0.08);
+    color: #FBBF24;
+    border-color: rgba(245, 158, 11, 0.25);
+}
+
+.expanded-project-dialog .dialog-header button {
+    flex-shrink: 0;
+}
+
+
+/* Detail navigation */
+
+.detail-tabs {
+    display: flex;
+    gap: 8px;
+    padding: 0 32px;
+    overflow-x: auto;
+    flex-shrink: 0;
+    border-bottom: 1px solid var(--border-color);
+    scrollbar-width: thin;
+}
+
+.detail-tab {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-shrink: 0;
+    padding: 14px 16px;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    background: transparent;
+    color: var(--text-secondary);
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color var(--transition-fast),
+                border-color var(--transition-fast);
+}
+
+.detail-tab svg {
+    width: 16px;
+    height: 16px;
+}
+
+.detail-tab:hover,
+.detail-tab.active {
+    color: var(--accent-hover);
+}
+
+.detail-tab.active {
+    border-bottom-color: var(--accent-primary);
+}
+
+
+/* Scrollable detail content */
+
+.detail-body {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 28px 32px;
+    scrollbar-width: thin;
+    scrollbar-color: #304039 var(--bg-primary);
+}
+
+.detail-panel {
+    min-width: 0;
+}
+
+.detail-panel[hidden] {
+    display: none !important;
+}
+
+.expanded-project-dialog .detail-panel h4 {
+    color: var(--text-primary);
+    font-size: 1.15rem;
+    margin-bottom: 18px;
+}
+
+.expanded-project-dialog .detail-panel p {
+    line-height: 1.8;
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+}
+
+
+/* Technical metrics */
+
+.detail-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 32px;
+}
+
+.detail-metric {
+    min-width: 0;
+    padding: 22px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background: var(--bg-card);
+}
+
+.metric-value {
+    display: block;
+    color: var(--accent-primary);
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.metric-label {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+
+/* Technologies and implementation highlights */
+
+.detail-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+
+.expanded-project-dialog .detail-list {
+    padding-left: 22px;
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.detail-list li::marker {
+    color: var(--accent-primary);
+}
+
+
+/* Architecture preview */
+
+.architecture-preview {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    background: var(--bg-card);
+    overflow: hidden;
+    cursor: zoom-in;
+}
+
+.architecture-preview img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.image-expand-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: rgba(11, 13, 12, 0.92);
+    color: var(--text-primary);
+    font-size: 12px;
+    border: 1px solid var(--accent-border);
+}
+
+.image-expand-label svg {
+    width: 15px;
+    height: 15px;
+}
+
+.expanded-project-dialog .detail-note {
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+
+/* Technical workflow */
+
+.detail-workflow {
+    display: grid;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    counter-reset: workflow;
+}
+
+.expanded-project-dialog .detail-workflow li {
+    counter-increment: workflow;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 18px;
+    margin: 0;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background: var(--bg-card);
+    color: var(--text-primary);
+    font-size: 14px;
+}
+
+.detail-workflow li::before {
+    content: counter(workflow, decimal-leading-zero);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: rgba(16, 185, 129, 0.08);
+    color: var(--accent-primary);
+    font-family: var(--font-mono);
+    font-size: 13px;
+}
+
+
+/* Screenshot gallery */
+
+.detail-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.gallery-card {
+    min-width: 0;
+    overflow: hidden;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.gallery-image-button {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    background: #080A09;
+    border: 0;
+    cursor: zoom-in;
+}
+
+.gallery-image-button img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+    display: block;
+}
+
+.gallery-card-content {
+    padding: 18px;
+}
+
+.gallery-card-content h5 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.expanded-project-dialog .gallery-card-content p {
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.7;
+}
+
+.gallery-empty {
+    grid-column: 1 / -1;
+    padding: 32px;
+    text-align: center;
+    border: 1px dashed var(--accent-border);
+    border-radius: 12px;
+    background: var(--bg-card);
+}
+
+.gallery-empty svg {
+    width: 36px;
+    height: 36px;
+    color: var(--accent-primary);
+    margin-bottom: 14px;
+}
+
+
+/* Troubleshooting case studies */
+
+.detail-challenges {
+    display: grid;
+    gap: 18px;
+}
+
+.challenge-card {
+    padding: 24px;
+    border: 1px solid var(--border-color);
+    border-left: 3px solid var(--accent-primary);
+    border-radius: 12px;
+    background: var(--bg-card);
+}
+
+.challenge-card h5 {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.challenge-field {
+    margin-bottom: 18px;
+}
+
+.challenge-field:last-child {
+    margin-bottom: 0;
+}
+
+.challenge-label {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--accent-hover);
+    margin-bottom: 6px;
+}
+
+.expanded-project-dialog .challenge-field p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* Detail footer */
+
+.detail-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 16px;
+    padding: 16px 32px;
+    border-top: 1px solid var(--border-color);
+    background: var(--bg-card);
+}
+
+.detail-footer > span {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+
+/* Full-size image viewer */
+
+.project-image-viewer {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(1400px, calc(100% - 32px));
+    height: min(1000px, 94vh);
+    height: min(1000px, 94dvh);
+    max-height: 94dvh;
+    padding: 0;
+    overflow: hidden;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    border: 1px solid var(--accent-border);
+    border-radius: 16px;
+}
+
+.project-image-viewer[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-image-viewer::backdrop {
+    background: rgba(0, 0, 0, 0.94);
+}
+
+.viewer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 24px;
+    flex-shrink: 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.viewer-header h3 {
+    font-size: 1.1rem;
+}
+
+.viewer-header button {
+    flex-shrink: 0;
+}
+
+.viewer-image-container {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    overflow: auto;
+    background: #080A09;
+}
+
+.viewer-image-container img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.viewer-footer {
+    padding: 16px 24px;
+    flex-shrink: 0;
+    border-top: 1px solid var(--border-color);
+    max-height: 30%;
+    overflow-y: auto;
+}
+
+.viewer-footer p {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.viewer-footer a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--accent-hover);
+}
+
+.viewer-footer a svg {
+    width: 15px;
+    height: 15px;
+}
+
+html.project-modal-open,
+html.project-modal-open body {
+    overflow: hidden;
+}

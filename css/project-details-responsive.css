@@ -1,0 +1,139 @@
+/* ========================================
+   RESPONSIVE EXPANDED PROJECT DETAILS
+   ======================================== */
+
+@media (max-width: 900px) {
+
+    .project-dialog.expanded-project-dialog {
+        width: calc(100% - 32px);
+    }
+
+    .expanded-project-dialog .dialog-header {
+        padding: 24px;
+    }
+
+    .detail-tabs {
+        padding: 0 24px;
+    }
+
+    .detail-body {
+        padding: 24px;
+    }
+
+    .detail-footer {
+        padding: 16px 24px;
+    }
+
+    .detail-metric {
+        padding: 18px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .project-dialog.expanded-project-dialog {
+        width: calc(100% - 20px);
+        height: 94dvh;
+        max-height: 94dvh;
+        border-radius: 14px;
+    }
+
+    .expanded-project-dialog .dialog-header {
+        padding: 18px;
+    }
+
+    .detail-tabs {
+        padding: 0 12px;
+        gap: 4px;
+    }
+
+    .detail-tab {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .detail-body {
+        padding: 20px 18px;
+    }
+
+    .detail-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .detail-gallery {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .detail-footer {
+        padding: 14px 18px;
+    }
+
+    .detail-footer > span {
+        display: none;
+    }
+
+    .detail-footer .btn {
+        width: 100%;
+    }
+
+    .challenge-card {
+        padding: 18px;
+    }
+
+    .project-image-viewer {
+        width: calc(100% - 16px);
+        height: 94dvh;
+    }
+
+    .viewer-header,
+    .viewer-footer {
+        padding: 14px 16px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .expanded-project-dialog .dialog-header h3 {
+        font-size: 1.3rem;
+    }
+
+    .expanded-project-dialog .detail-eyebrow {
+        font-size: 10px;
+    }
+
+    .detail-metric {
+        padding: 14px;
+    }
+
+    .metric-value {
+        font-size: 1.6rem;
+    }
+
+    .metric-label {
+        font-size: 11px;
+    }
+
+    .detail-tab svg {
+        display: none;
+    }
+
+    .expanded-project-dialog .detail-workflow li {
+        padding: 12px;
+        font-size: 13px;
+        gap: 10px;
+    }
+
+    .image-expand-label {
+        font-size: 10px;
+        padding: 5px 8px;
+    }
+
+    .viewer-image-container {
+        padding: 6px;
+    }
+
+}

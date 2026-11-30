@@ -38,6 +38,8 @@
     <!-- Stylesheets -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/project-details.css?v=1">
+    <link rel="stylesheet" href="css/project-details-responsive.css?v=1">
 
     <!-- JavaScript -->
     <script src="js/projects.js" defer></script>
@@ -846,32 +848,306 @@
 
         </div>
 
-        <dialog id="project-dialog"
-                class="project-dialog"
-                aria-labelledby="dialog-title">
+<!-- Expanded Project Details -->
 
-            <div class="dialog-header">
+<dialog id="project-dialog"
+        class="project-dialog expanded-project-dialog"
+        aria-labelledby="dialog-title">
 
-                <h3 id="dialog-title"></h3>
+    <header class="dialog-header">
 
-                <button type="button"
-                        id="dialog-close"
-                        class="carousel-arrow"
-                        aria-label="Close project details">
+        <div class="detail-heading">
 
-                    <i data-lucide="x"></i>
+            <p class="detail-eyebrow"
+               id="detail-project-number"></p>
 
-                </button>
+            <h3 id="dialog-title"></h3>
 
-            </div>
+            <p id="detail-category"></p>
+
+            <span id="detail-status"
+                  class="detail-status"></span>
+
+        </div>
+
+        <button type="button"
+                id="dialog-close"
+                class="carousel-arrow"
+                aria-label="Close project details"
+                autofocus>
+
+            <i data-lucide="x"></i>
+
+        </button>
+
+    </header>
+
+    <nav class="detail-tabs"
+         role="tablist"
+         aria-label="Project information">
+
+        <button type="button"
+                id="tab-overview"
+                class="detail-tab active"
+                role="tab"
+                aria-selected="true"
+                aria-controls="panel-overview"
+                data-tab="overview">
+
+            <i data-lucide="layout-dashboard"></i>
+            Overview
+
+        </button>
+
+        <button type="button"
+                id="tab-architecture"
+                class="detail-tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-architecture"
+                tabindex="-1"
+                data-tab="architecture">
+
+            <i data-lucide="workflow"></i>
+            Architecture
+
+        </button>
+
+        <button type="button"
+                id="tab-gallery"
+                class="detail-tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-gallery"
+                tabindex="-1"
+                data-tab="gallery">
+
+            <i data-lucide="images"></i>
+            Gallery
+
+        </button>
+
+        <button type="button"
+                id="tab-troubleshooting"
+                class="detail-tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-troubleshooting"
+                tabindex="-1"
+                data-tab="troubleshooting">
+
+            <i data-lucide="wrench"></i>
+            Troubleshooting
+
+        </button>
+
+        <button type="button"
+                id="tab-security"
+                class="detail-tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-security"
+                tabindex="-1"
+                data-tab="security">
+
+            <i data-lucide="shield-check"></i>
+            Security
+
+        </button>
+
+    </nav>
+
+    <div class="detail-body" id="detail-body">
+
+        <!-- Overview -->
+
+        <section id="panel-overview"
+                 class="detail-panel"
+                 role="tabpanel"
+                 aria-labelledby="tab-overview"
+                 tabindex="0">
+
+            <h4>Project Overview</h4>
 
             <p id="dialog-description"></p>
 
-            <h4>Implementation highlights</h4>
+            <h4>Technical Achievements</h4>
 
-            <ul id="dialog-highlights"></ul>
+            <div id="detail-metrics"
+                 class="detail-metrics"></div>
 
-        </dialog>
+            <h4>Technology Stack</h4>
+
+            <div id="detail-technologies"
+                 class="detail-technologies"></div>
+
+            <h4>Implementation Highlights</h4>
+
+            <ul id="dialog-highlights"
+                class="detail-list"></ul>
+
+        </section>
+
+        <!-- Architecture -->
+
+        <section id="panel-architecture"
+                 class="detail-panel"
+                 role="tabpanel"
+                 aria-labelledby="tab-architecture"
+                 tabindex="0"
+                 hidden>
+
+            <h4>System Architecture</h4>
+
+            <button type="button"
+                    id="architecture-preview"
+                    class="architecture-preview"
+                    aria-label="Enlarge architecture diagram">
+
+                <img id="detail-architecture"
+                     alt="Project architecture diagram">
+
+                <span class="image-expand-label">
+                    <i data-lucide="maximize-2"></i>
+                    Enlarge Diagram
+                </span>
+
+            </button>
+
+            <p class="detail-note">
+                Architecture represents the documented
+                lab implementation.
+            </p>
+
+            <h4>Technical Workflow</h4>
+
+            <ol id="detail-workflow"
+                class="detail-workflow"></ol>
+
+        </section>
+
+        <!-- Screenshot Gallery -->
+
+        <section id="panel-gallery"
+                 class="detail-panel"
+                 role="tabpanel"
+                 aria-labelledby="tab-gallery"
+                 tabindex="0"
+                 hidden>
+
+            <h4>Implementation Evidence</h4>
+
+            <p id="detail-gallery-description"></p>
+
+            <div id="detail-gallery"
+                 class="detail-gallery"></div>
+
+        </section>
+
+        <!-- Troubleshooting -->
+
+        <section id="panel-troubleshooting"
+                 class="detail-panel"
+                 role="tabpanel"
+                 aria-labelledby="tab-troubleshooting"
+                 tabindex="0"
+                 hidden>
+
+            <h4>Challenges and Solutions</h4>
+
+            <div id="detail-challenges"
+                 class="detail-challenges"></div>
+
+        </section>
+
+        <!-- Security -->
+
+        <section id="panel-security"
+                 class="detail-panel"
+                 role="tabpanel"
+                 aria-labelledby="tab-security"
+                 tabindex="0"
+                 hidden>
+
+            <h4>Security Implementation</h4>
+
+            <ul id="detail-security"
+                class="detail-list"></ul>
+
+            <h4>Scope and Limitations</h4>
+
+            <ul id="detail-limitations"
+                class="detail-list"></ul>
+
+        </section>
+
+    </div>
+
+    <footer class="detail-footer">
+
+        <span>Technical Project Portfolio</span>
+
+        <a id="detail-github"
+           class="btn btn-outline"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <i data-lucide="github"></i>
+            View Source Repository
+
+        </a>
+
+    </footer>
+
+</dialog>
+
+
+<!-- Full-size Image Viewer -->
+
+<dialog id="project-image-viewer"
+        class="project-image-viewer"
+        aria-labelledby="viewer-title">
+
+    <header class="viewer-header">
+
+        <h3 id="viewer-title">Implementation Evidence</h3>
+
+        <button type="button"
+                id="viewer-close"
+                class="carousel-arrow"
+                aria-label="Close image viewer"
+                autofocus>
+
+            <i data-lucide="x"></i>
+
+        </button>
+
+    </header>
+
+    <div class="viewer-image-container">
+
+        <img id="viewer-image" alt="">
+
+    </div>
+
+    <footer class="viewer-footer">
+
+        <p id="viewer-description"></p>
+
+        <a id="viewer-original"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Open Original Image
+
+            <i data-lucide="external-link"></i>
+
+        </a>
+
+    </footer>
+
+</dialog>
+
 
     </div>
 

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img">
+<title>Server Health Monitor</title>
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+<path d="M0 0 L8 4 L0 8 Z" fill="#10B981"/>
+</marker>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".025"/>
+</pattern>
+</defs>
+<rect width="1200" height="800" rx="24" fill="#0B0D0C"/>
+<rect width="1200" height="800" fill="url(#grid)"/>
+<g font-family="Inter, Arial, sans-serif">
+<text x="40" y="42" font-size="16" fill="#10B981" text-anchor="start" font-weight="600">SHAMIL.DEV / PROJECT ARCHITECTURE</text>
+<text x="40" y="88" font-size="34" fill="#F1F5F9" text-anchor="start" font-weight="700">Server Health Monitor</text>
+<text x="40" y="119" font-size="18" fill="#9CA3AF" text-anchor="start" font-weight="400">Independent Bash and Python monitoring implementations</text>
+<path d="M40 143 H1160" stroke="#304039"/>
+<rect x="400" y="165" width="400" height="95" rx="14" fill="#151A18" stroke="#10B981" stroke-opacity=".65" stroke-width="2"/>
+<text x="600.0" y="197" font-size="22" fill="#F1F5F9" text-anchor="middle" font-weight="600">Linux Environment</text>
+<text x="600.0" y="225" font-size="16" fill="#9CA3AF" text-anchor="middle" font-weight="400">Execute a monitoring cycle</text>
+<rect x="40" y="320" width="530" height="390" rx="18" fill="#151A18" fill-opacity=".35" stroke="#304039" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="60" y="348" font-size="17" fill="#10B981" text-anchor="start" font-weight="600">BASH IMPLEMENTATION</text>
+<rect x="630" y="320" width="530" height="390" rx="18" fill="#151A18" fill-opacity=".35" stroke="#304039" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="650" y="348" font-size="17" fill="#10B981" text-anchor="start" font-weight="600">PYTHON IMPLEMENTATION</text>
+<polyline points="600,260 600,290 305,290 305,320" fill="none" stroke="#10B981" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="600,290 895,290 895,320" fill="none" stroke="#10B981" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="65" y="365" width="480" height="95" rx="14" fill="#151A18" stroke="#10B981" stroke-opacity=".65" stroke-width="2"/>
+<text x="305.0" y="397" font-size="22" fill="#F1F5F9" text-anchor="middle" font-weight="600">Bash Scripts</text>
+<text x="305.0" y="425" font-size="16" fill="#9CA3AF" text-anchor="middle" font-weight="400">Linux commands and shell automation</text>
+<rect x="655" y="365" width="480" height="95" rx="14" fill="#151A18" stroke="#10B981" stroke-opacity=".65" stroke-width="2"/>
+<text x="895.0" y="397" font-size="22" fill="#F1F5F9" text-anchor="middle" font-weight="600">Python Modules</text>
+<text x="895.0" y="425" font-size="16" fill="#9CA3AF" text-anchor="middle" font-weight="400">psutil and JSON configuration</text>
+<rect x="65" y="495" width="480" height="105" rx="14" fill="#151A18" stroke="#10B981" stroke-opacity=".65" stroke-width="2"/>
+<text x="305.0" y="527" font-size="22" fill="#F1F5F9" text-anchor="middle" font-weight="600">System Checks</text>
+<text x="305.0" y="555" font-size="16" fill="#9CA3AF" text-anchor="middle" font-weight="400">Resources, processes and services</text>
+<text x="305.0" y="579" font-size="16" fill="#9CA3AF" text-anchor="middle" font-weight="400">Internet connectivity</text>
+<rect x="655" y="495" width="480" height="105" rx="14" fill="#151A18" stroke="#10B981" stroke-opacity=".65" stroke-width="2"/>
+<text x="895.0" y="527" font-size="22" fill="#F1F5F9" text-anchor="middle" font-weight="600">System Metrics</text>
+<text x="895.0" y="555" font-size="16" fill="#9CA3AF" text-anchor="middle" font-weight="400">CPU, memory, disk, uptime</text>
+<text x="895.0" y="579" font-size="16" fill="#9CA3AF" text-anchor="middle" font-weight="400">Selected services and thresholds</text>
+<rect x="65" y="630" width="480" height="65" rx="14" fill="#151A18" stroke="#10B981" stroke-opacity=".65" stroke-width="2"/>
+<text x="305.0" y="662" font-size="22" fill="#F1F5F9" text-anchor="middle" font-weight="600">Output, Logs and Cleanup</text>
+<rect x="655" y="630" width="480" height="65" rx="14" fill="#151A18" stroke="#10B981" stroke-opacity=".65" stroke-width="2"/>
+<text x="895.0" y="662" font-size="22" fill="#F1F5F9" text-anchor="middle" font-weight="600">Logs, Reports and Cleanup</text>
+<polyline points="305,460 305,495" fill="none" stroke="#10B981" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="895,460 895,495" fill="none" stroke="#10B981" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="305,600 305,630" fill="none" stroke="#10B981" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="895,600 895,630" fill="none" stroke="#10B981" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M40 742 H1160" stroke="#304039"/>
+<text x="40" y="775" font-size="16" fill="#9CA3AF" text-anchor="start" font-weight="400">Single-cycle monitoring | Python supports Docker and Compose</text>
+<text x="1160" y="775" font-size="16" fill="#10B981" text-anchor="end" font-weight="600">SHAMIL.DEV</text>
+</g>
+</svg>
