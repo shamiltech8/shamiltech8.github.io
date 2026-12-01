@@ -20,5 +20,8 @@ desktop.ini
 # Dependencies
 node_modules/
 
-# CVs pending public-release review
+# Approved public CVs
 assets/resumes/*.pdf
+!assets/resumes/cloud-devops.pdf
+!assets/resumes/linux-sysadmin.pdf
+!assets/resumes/it-support.pdf

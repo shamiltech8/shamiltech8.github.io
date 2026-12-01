@@ -30,7 +30,7 @@ const portfolioProjects = [
             "https://github.com/shamiltech8/cloud-native-task-manager",
 
         image:
-            "assets/images/projects/cloud-native-task-manager/screenshots/jenkins-pipeline.png",
+            "assets/images/projects/cloud-native-task-manager/screenshots/jenkins-pipeline.webp",
 
         imageAlt:
             "Jenkins CI/CD pipeline execution for the Cloud-Native Task Manager",
@@ -101,37 +101,37 @@ const portfolioProjects = [
 
         screenshots: [
             {
-                src: "assets/images/projects/cloud-native-task-manager/screenshots/jenkins-pipeline.png",
+                src: "assets/images/projects/cloud-native-task-manager/screenshots/jenkins-pipeline.webp",
                 title: "Jenkins CI/CD Pipeline",
                 description:
                     "Automated application build, testing, image publishing and deployment workflow."
             },
             {
-                src: "assets/images/projects/cloud-native-task-manager/screenshots/kubectl-pods.png",
+                src: "assets/images/projects/cloud-native-task-manager/screenshots/kubectl-pods.webp",
                 title: "Kubernetes Deployment",
                 description:
                     "Application workload, pod readiness and deployment verification in Minikube."
             },
             {
-                src: "assets/images/projects/cloud-native-task-manager/screenshots/grafana-dashboard.png",
+                src: "assets/images/projects/cloud-native-task-manager/screenshots/grafana-dashboard.webp",
                 title: "Application Monitoring",
                 description:
                     "Application metrics visualized through Grafana dashboards."
             },
             {
-                src: "assets/images/projects/cloud-native-task-manager/screenshots/grafana-kubernetes.png",
+                src: "assets/images/projects/cloud-native-task-manager/screenshots/grafana-kubernetes.webp",
                 title: "Kubernetes Monitoring",
                 description:
                     "Kubernetes workload and resource monitoring."
             },
             {
-                src: "assets/images/projects/cloud-native-task-manager/screenshots/prometheus-targets.png",
+                src: "assets/images/projects/cloud-native-task-manager/screenshots/prometheus-targets.webp",
                 title: "Prometheus Targets",
                 description:
                     "Monitoring target discovery and scrape health verification."
             },
             {
-                src: "assets/images/projects/cloud-native-task-manager/screenshots/prometheus-alert-firing.png",
+                src: "assets/images/projects/cloud-native-task-manager/screenshots/prometheus-alert-firing.webp",
                 title: "Failure Detection and Alerting",
                 description:
                     "Verified Prometheus alert firing during a controlled application failure."
@@ -223,7 +223,7 @@ const portfolioProjects = [
             "https://github.com/shamiltech8/server-health-monitor",
 
         image:
-            "assets/images/projects/server-health-monitor/screenshots/python-monitor.png",
+            "assets/images/projects/server-health-monitor/screenshots/python-monitor.webp",
 
         imageAlt:
             "Python-based Linux server health monitoring output",
@@ -283,25 +283,25 @@ const portfolioProjects = [
 
         screenshots: [
             {
-                src: "assets/images/projects/server-health-monitor/screenshots/python-monitor.png",
+                src: "assets/images/projects/server-health-monitor/screenshots/python-monitor.webp",
                 title: "Python System Monitoring",
                 description:
                     "Modular Python monitoring implementation displaying system resource and service health information."
             },
             {
-                src: "assets/images/projects/server-health-monitor/screenshots/bash-monitor.png",
+                src: "assets/images/projects/server-health-monitor/screenshots/bash-monitor.webp",
                 title: "Bash System Monitoring",
                 description:
                     "Linux shell scripts collecting system information and displaying health monitoring output."
             },
             {
-                src: "assets/images/projects/server-health-monitor/screenshots/docker-run.png",
+                src: "assets/images/projects/server-health-monitor/screenshots/docker-run.webp",
                 title: "Docker Container Execution",
                 description:
                     "Execution of the containerized Python monitoring application."
             },
             {
-                src: "assets/images/projects/server-health-monitor/screenshots/docker-compose.png",
+                src: "assets/images/projects/server-health-monitor/screenshots/docker-compose.webp",
                 title: "Docker Compose Execution",
                 description:
                     "Building and executing the monitoring application using Docker Compose."
@@ -551,7 +551,7 @@ const portfolioProjects = [
             "https://github.com/shamiltech8/It-Infrastructure-Service-Operations",
 
         image:
-            "assets/images/projects/it-infrastructure-operations/screenshots/glpi-ticket-management.png",
+            "assets/images/projects/it-infrastructure-operations/screenshots/glpi-ticket-management.webp",
 
         imageAlt:
             "GLPI helpdesk and incident management implementation",
@@ -633,55 +633,55 @@ const portfolioProjects = [
 
         screenshots: [
             {
-                src: "assets/images/projects/it-infrastructure-operations/screenshots/glpi-ticket-management.png",
+                src: "assets/images/projects/it-infrastructure-operations/screenshots/glpi-ticket-management.webp",
                 title: "Centralized IT Service Management",
                 description:
                     "GLPI helpdesk environment demonstrating simulated incident and service request management."
             },
             {
-                src: "assets/images/projects/it-infrastructure-operations/screenshots/glpi-asset-management.png",
+                src: "assets/images/projects/it-infrastructure-operations/screenshots/glpi-asset-management.webp",
                 title: "IT Asset Management",
                 description:
                     "Centralized inventory of simulated business computer assets."
             },
             {
-                src: "assets/images/projects/it-infrastructure-operations/screenshots/glpi-sla-automation.png",
+                src: "assets/images/projects/it-infrastructure-operations/screenshots/glpi-sla-automation.webp",
                 title: "SLA Assignment Automation",
                 description:
                     "GLPI configuration for automated service-level assignment."
             },
             {
-                src: "assets/images/projects/it-infrastructure-operations/screenshots/windows-hardware-diagnostics.png",
+                src: "assets/images/projects/it-infrastructure-operations/screenshots/windows-hardware-diagnostics.webp",
                 title: "Windows Hardware Diagnostics",
                 description:
                     "PowerShell-based inspection of Windows system hardware and resource health."
             },
             {
-                src: "assets/images/projects/it-infrastructure-operations/screenshots/windows-backup-recovery.png",
+                src: "assets/images/projects/it-infrastructure-operations/screenshots/windows-backup-recovery.webp",
                 title: "Backup and Recovery",
                 description:
                     "File backup and restoration practice with integrity verification."
             },
             {
-                src: "assets/images/projects/it-infrastructure-operations/screenshots/windows-security-audit.png",
+                src: "assets/images/projects/it-infrastructure-operations/screenshots/windows-security-audit.webp",
                 title: "Windows Security Auditing",
                 description:
                     "Security event inspection covering authentication and account management activities."
             },
             {
-                src: "assets/images/projects/it-infrastructure-operations/screenshots/ntfs-access-management.png",
+                src: "assets/images/projects/it-infrastructure-operations/screenshots/ntfs-access-management.webp",
                 title: "Departmental Access Management",
                 description:
                     "Group-based NTFS permissions for simulated business departments."
             },
             {
-                src: "assets/images/projects/it-infrastructure-operations/screenshots/smb-share-configuration.png",
+                src: "assets/images/projects/it-infrastructure-operations/screenshots/smb-share-configuration.webp",
                 title: "SMB File Sharing",
                 description:
                     "Windows SMB share configuration with departmental access permissions and Access-Based Enumeration."
             },
             {
-                src: "assets/images/projects/it-infrastructure-operations/screenshots/glpi-permission-incident.png",
+                src: "assets/images/projects/it-infrastructure-operations/screenshots/glpi-permission-incident.webp",
                 title: "Access Incident Resolution",
                 description:
                     "GLPI documentation of a controlled departmental file access incident."

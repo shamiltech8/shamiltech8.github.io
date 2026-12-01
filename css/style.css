@@ -2318,3 +2318,17 @@ button.contact-action {
     }
 
 }
+
+/* Optimized local technology SVG logos */
+
+.technology .technology-logo {
+    display: block;
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.technology .technology-logo-light {
+    filter: brightness(0) invert(1);
+}
