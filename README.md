@@ -1,4 +1,7 @@
 # shamiltech8.github.io
+
+[![Portfolio CI/CD](https://github.com/shamiltech8/shamiltech8.github.io/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/shamiltech8/shamiltech8.github.io/actions/workflows/deploy.yml)
+
 Personal Cloud &amp; DevOps engineering portfolio showcasing hands-on projects, infrastructure automation, system administration and technical skills.
 
 ## Interactive Project Showcase
@@ -57,3 +60,42 @@ Public file integrity was validated using HTTP status
 checks and SHA-256 checksum comparison.
 
 Deployment documentation: [Phase 6 Log](docs/Phase-6-Log.md)
+
+## Automated CI/CD Pipeline
+
+The portfolio uses a custom GitHub Actions pipeline
+for automated validation, artifact packaging,
+GitHub Pages deployment and production verification.
+
+### Pipeline Architecture
+
+Push / Pull Request
+-> Validate
+-> Package
+-> Deploy
+-> Smoke Test
+
+Production deployment is restricted to the main branch.
+
+### Verified Pipeline Metrics
+
+| Metric | Result |
+|---|---|
+| Successful pipeline jobs | 4/4 |
+| Automated validation | 154/154 passed |
+| Production smoke tests | 56/56 passed |
+| Combined checks | 210/210 passed |
+| Packaged files | 60 |
+| Build directory size | 4.07 MiB |
+| First successful workflow duration | 56 seconds |
+| Intentional CI failure detection | Verified |
+
+### Failure Handling
+
+An intentional missing-file test verified that
+validation failures prevent downstream deployment jobs.
+
+Production file integrity is verified using
+HTTP status checks and SHA-256 checksums.
+
+Detailed documentation: [Phase 7 Log](docs/Phase-7-Log.md)
