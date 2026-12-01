@@ -2362,3 +2362,14 @@ button.contact-action {
 .technology-logo[src$="nginx-original.svg"] {
     filter: brightness(1.5);
 }
+
+/* Prevent awkward technology name wrapping */
+.technology {
+    overflow-wrap: normal;
+    word-break: normal;
+}
+
+.technology span {
+    overflow-wrap: normal;
+    word-break: normal;
+}
