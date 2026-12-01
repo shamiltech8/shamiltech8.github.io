@@ -25,3 +25,8 @@ assets/resumes/*.pdf
 !assets/resumes/cloud-devops.pdf
 !assets/resumes/linux-sysadmin.pdf
 !assets/resumes/it-support.pdf
+
+# Generated CI/CD build output
+dist/
+__pycache__/
+*.pyc
