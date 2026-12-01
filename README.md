@@ -37,3 +37,23 @@ The portfolio includes four technical project showcases:
 
 All projects represent documented hands-on lab implementations.
 The IT Infrastructure & Service Operations project remains in progress.
+
+## Live Website
+
+**Portfolio:** https://shamiltech8.github.io/
+
+Hosted on GitHub Pages with enforced HTTPS.
+
+### Deployment Verification
+
+| Verification | Result |
+|---|---|
+| Public URL, HTTPS and DNS | 8/8 passed |
+| Manual browser verification | 10/10 passed |
+| Public file integrity | 56/56 passed |
+| Git synchronization | Verified |
+
+Public file integrity was validated using HTTP status
+checks and SHA-256 checksum comparison.
+
+Deployment documentation: [Phase 6 Log](docs/Phase-6-Log.md)
