@@ -2332,3 +2332,33 @@ button.contact-action {
 .technology .technology-logo-light {
     filter: brightness(0) invert(1);
 }
+
+/* Technology logo contrast correction */
+
+.technology-logo[src$="jenkins-line.svg"] {
+    filter: brightness(0) invert(1);
+}
+
+.technology-logo[src$="terraform-plain.svg"] {
+    filter: brightness(0) saturate(100%)
+            invert(46%) sepia(85%) saturate(2200%)
+            hue-rotate(235deg);
+}
+
+.technology-logo[src$="bash-plain.svg"] {
+    filter: brightness(0) invert(0.85);
+}
+
+.technology-logo[src$="powershell-plain.svg"] {
+    filter: brightness(0) saturate(100%)
+            invert(48%) sepia(90%) saturate(1800%)
+            hue-rotate(175deg);
+}
+
+.technology-logo[src$="postgresql-plain.svg"] {
+    filter: brightness(1.6);
+}
+
+.technology-logo[src$="nginx-original.svg"] {
+    filter: brightness(1.5);
+}
