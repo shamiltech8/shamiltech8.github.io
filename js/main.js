@@ -2,7 +2,7 @@
 "use strict";
 
 /* ========================================
-   SHAMIL.DEV — MAIN APPLICATION
+   MUHAMMED SHAMIL — MAIN APPLICATION
    ======================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -307,7 +307,7 @@ document.addEventListener("DOMContentLoaded", () => {
     detectActiveSection();
 
     console.log(
-        "Shamil.dev portfolio initialized."
+        "Muhammed Shamil portfolio initialized."
     );
 
     console.log(
